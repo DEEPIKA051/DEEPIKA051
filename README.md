@@ -1,6 +1,3 @@
-# Ratna-Deepika-B
-My GitHub Profile README — ECE Undergrad | Digital Design, Verilog HDL &amp; VLSI
-
 # Hi, I'm Ratna Deepika 👋
 
 🎓 **B.Tech Electronics and Communication Engineering (ECE)**  
@@ -20,10 +17,16 @@ My GitHub Profile README — ECE Undergrad | Digital Design, Verilog HDL &amp; V
 
 ---
 
-### 🚀 Upcoming Projects
-- **Combinational Circuits** (Adders, Multiplexers, Decoders, Encoders, ALU)
-- **Sequential Circuits** (Flip-Flops, Counters, Shift Registers)
-- **Finite State Machines (FSM)** (Sequence Detectors, Traffic Light Controller, Mealy & Moore Machines)
+### 🚀 Digital Design Roadmap
+- [x] **Basic Logic Gates** (AND, OR, NOT, NAND, NOR, XOR, XNOR)
+- [ ] **Combinational Circuits** (Adders, Multiplexers, Decoders, Encoders, ALU)
+- [ ] **Sequential Circuits** (Flip-Flops, Counters, Shift Registers)
+- [ ] **Finite State Machines (FSM)** (Sequence Detectors, Traffic Light Controller, Mealy & Moore Machines)
+
+---
+
+### 📊 GitHub Stats
+![Ratna Deepika's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DEEPIKA051&show_icons=true&theme=tokyonight)
 
 ---
 
